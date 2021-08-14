@@ -197,3 +197,4 @@ class TestDownloadManager:
             
             # Should not raise exception
             self.download_manager.cleanup_temp_file("test_file")
+
