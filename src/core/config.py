@@ -115,3 +115,4 @@ class Config:
         self.download.base_url = base_url
         self.download.public_key_path = public_key_path
         self.save()
+
