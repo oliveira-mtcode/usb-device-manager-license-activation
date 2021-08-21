@@ -231,3 +231,4 @@ class LicenseManager:
                 json.dump(licenses, f, indent=2)
         except Exception as e:
             self.logger.error(f"Error saving licenses: {e}")
+
