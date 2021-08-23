@@ -248,3 +248,4 @@ class USBManager:
         except Exception as e:
             self.logger.warning(f"Error checking device accessibility: {e}")
             return False
+
