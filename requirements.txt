@@ -8,3 +8,4 @@ psutil==5.9.6
 pytest==7.4.3
 pytest-qt==4.2.0
 
+
