@@ -205,3 +205,4 @@ class TestUSBManager:
                         assert 'cpu_count' in sys_info
                         assert 'memory_total' in sys_info
 
+
