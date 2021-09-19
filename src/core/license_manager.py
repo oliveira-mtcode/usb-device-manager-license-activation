@@ -232,3 +232,4 @@ class LicenseManager:
         except Exception as e:
             self.logger.error(f"Error saving licenses: {e}")
 
+
