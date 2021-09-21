@@ -249,3 +249,4 @@ class USBManager:
             self.logger.warning(f"Error checking device accessibility: {e}")
             return False
 
+
