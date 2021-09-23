@@ -498,3 +498,4 @@ class MainWindow(QMainWindow):
                          "A cross-platform Python GUI application for managing "
                          "USB devices with secure licensing.")
 
+
