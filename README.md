@@ -20,45 +20,6 @@ A robust, production-ready cross-platform Python GUI application for managing US
 - Internet connection for license verification and package downloads
 - Administrator/root privileges for USB device access (on some systems)
 
-## 🛠️ Installation
-
-### Option 1: Using pip (Recommended)
-
-```bash
-# Clone the repository
-git clone https://github.com/oliveira-mtcode/usb-device-manager-license-activation.git
-cd usb-device-manager
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Run the application
-python main.py
-```
-
-### Option 2: Development Installation
-
-```bash
-# Clone the repository
-git clone https://github.com/oliveira-mtcode/usb-device-manager-license-activation.git
-cd usb-device-manager
-
-# Create virtual environment
-python -m venv venv
-
-# Activate virtual environment
-# On Windows:
-venv\Scripts\activate
-# On macOS/Linux:
-source venv/bin/activate
-
-# Install in development mode
-pip install -e .
-
-# Run the application
-python main.py
-```
-
 ## 🔧 Configuration
 
 ### Cryptlex API Setup
@@ -135,26 +96,6 @@ python main.py
 - **Access Control**: Runtime checks for device accessibility
 - **Tamper Resistance**: Fingerprint changes indicate device modification
 
-## 🏗️ Architecture
-
-### Core Components
-
-```
-src/
-├── core/                    # Core business logic
-│   ├── config.py           # Configuration management
-│   ├── license_manager.py  # License verification and storage
-│   ├── usb_manager.py      # USB device detection and fingerprinting
-│   ├── download_manager.py # Secure download and verification
-│   └── logger.py           # Logging configuration
-├── gui/                     # User interface components
-│   └── main_window.py      # Main application window
-└── tests/                   # Test modules
-    ├── test_license_manager.py
-    ├── test_usb_manager.py
-    └── test_download_manager.py
-```
-
 ### Key Classes
 
 - **`LicenseManager`**: Handles license verification, storage, and validation
@@ -184,70 +125,6 @@ graph TD
     P --> Q[Application Ready]
 ```
 
-## 🧪 Testing
-
-Run the test suite to verify functionality:
-
-```bash
-# Run all tests
-pytest
-
-# Run specific test modules
-pytest tests/test_license_manager.py
-pytest tests/test_usb_manager.py
-pytest tests/test_download_manager.py
-
-# Run with coverage
-pytest --cov=src tests/
-```
-
-## 📝 Logging
-
-The application provides comprehensive logging:
-
-- **Log Location**: `~/.usb_device_manager/logs/`
-- **Log Levels**: DEBUG, INFO, WARNING, ERROR, CRITICAL
-- **Log Rotation**: Daily log files with automatic rotation
-- **Log Content**: Detailed operation logs, error tracking, and performance metrics
-
-## 🚨 Error Handling
-
-The application includes robust error handling for:
-
-- **Network Issues**: Automatic retry with exponential backoff
-- **Invalid License Keys**: Clear error messages with resolution steps
-- **Device Not Found**: Helpful guidance for device connection
-- **Download Failures**: Retry mechanisms and fallback options
-- **Signature Verification**: Security alerts for tampered packages
-- **Permission Issues**: Clear instructions for privilege escalation
-
-## 🔧 Troubleshooting
-
-### Common Issues
-
-1. **USB Device Not Detected**
-   - Ensure device drivers are installed
-   - Check USB connection and cable
-   - Verify device is powered on
-   - Try different USB port
-
-2. **License Verification Failed**
-   - Check internet connection
-   - Verify license key is correct
-   - Ensure Cryptlex API credentials are configured
-   - Check license expiration date
-
-3. **Download Failures**
-   - Verify download URL is accessible
-   - Check digital signature is correct
-   - Ensure public key is properly configured
-   - Check firewall and proxy settings
-
-4. **Permission Errors**
-   - Run application as administrator/root
-   - Check USB device permissions
-   - Verify file system permissions
-
 ### Debug Mode
 
 Enable debug logging for detailed troubleshooting:
@@ -257,29 +134,6 @@ Enable debug logging for detailed troubleshooting:
 logging_level = "DEBUG"
 ```
 
-## 🤝 Contributing
-
-We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details.
-
-### Development Setup
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests for new functionality
-5. Run the test suite
-6. Submit a pull request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🆘 Support
-
-- **Documentation**: [https://docs.usbdevicemanager.com](https://docs.usbdevicemanager.com)
-- **Issues**: [GitHub Issues](https://github.com/oliveira-mtcode/usb-device-manager-license-activation/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/oliveira-mtcode/usb-device-manager-license-activation/discussions)
-- **Email**: support@usbdevicemanager.com
 
 ## 🗺️ Roadmap
 
